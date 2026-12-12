@@ -15,7 +15,7 @@ These projects come from the 24-week Rutgers FinTech Bootcamp (November 2021 –
 | --- | --- | --- |
 | [Suspicious card transactions](https://github.com/gsaldutti/Looking-for-Suspicious-Transactions) | Which spending patterns warrant investigation? | SQL, hvPlot, Plotly Express |
 | [Credit risk](https://github.com/gsaldutti/Risky_Business) | How well do six approaches identify high-risk loans? | Resampling, ensemble classifiers |
-| [NICE Actimize](https://github.com/gsaldutti/NICE-ACTIMIZE) | How can financial institutions organize compliance investigations? | Business case study |
+| [NICE Actimize](https://github.com/gsaldutti/NICE-ACTIMIZE) | What slowed trade alert reviews at two investment banks? | User interviews and requirements analysis |
 | [Algorithmic trading](https://github.com/gsaldutti/Algorithmic_Trading) | How does the training period affect trading signals? | Moving averages, support vector classification |
 | [Portfolio analysis](https://github.com/gsaldutti/Whale-Portfolio) | How much risk accompanies portfolio returns? | Python, pandas, Sharpe ratios |
 | [Fine Wining](https://github.com/gsaldutti/Project2) | Can chemical measurements predict wine quality ratings? | Team project in classification and deep learning |
